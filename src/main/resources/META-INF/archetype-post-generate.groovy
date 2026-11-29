@@ -17,9 +17,15 @@ def javaDirectories = []
 javaDirectories << new File(request.getOutputDirectory(), request.getArtifactId() + "/src/main/java")
 javaDirectories << new File(request.getOutputDirectory(), request.getArtifactId() + "/src/test/java")
 
-var integrationPackageFile = new File(request.getOutputDirectory(),
-        request.getArtifactId() + "/src/test/java/" + request.package.replace('.', '/') + "/its")
-integrationPackageFile.mkdirs()
+var testPackageFile = new File(request.getOutputDirectory(),
+        request.getArtifactId() + "/src/test/java/" + request.package.replace('.', '/'))
+var integrationPackageFile = new File(testPackageFile, "its")
+if (request.properties['baseType'] in ["payara", "glassfish"]) {
+    integrationPackageFile.mkdirs()
+} else {
+    // needs an application server
+    new File(testPackageFile, "StarterIT.java").delete()
+}
 
 javaDirectories.each { it.eachFileRecurse {
     File javaFile ->

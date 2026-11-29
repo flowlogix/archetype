@@ -47,12 +47,14 @@
     </properties>
 
     <dependencies>
+#if (${baseType} != 'base')
         <dependency>
             <groupId>jakarta.platform</groupId>
             <artifactId>jakarta.jakartaee-api</artifactId>
             <version>${jakarta.ee.version}</version>
             <scope>provided</scope>
         </dependency>
+#end
 #if (${useAgenticAI} == true)
         <dependency>
             <groupId>jakarta.agentic-ai</groupId>
@@ -61,12 +63,14 @@
             <scope>provided</scope>
         </dependency>
 #end
+#if (${baseType} != 'base')
         <dependency>
             <groupId>org.projectlombok</groupId>
             <artifactId>lombok</artifactId>
             <version>${lombok.version}</version>
             <scope>provided</scope>
         </dependency>
+#end
 
         <dependency>
             <groupId>com.flowlogix.depchain</groupId>
