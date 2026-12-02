@@ -30,6 +30,11 @@
                 <plugin groupId="org.codehaus.mojo" artifactId="exec-maven-plugin"/>
             </plugins>
             <goalsLists>
+                <goalsList groupId="org.codehaus.mojo" artifactId="build-helper-maven-plugin">
+                    <goals>
+                        <goal>regex-property</goal>
+                    </goals>
+                </goalsList>
                 <goalsList artifactId="maven-dependency-plugin">
                     <goals>
                         <goal>properties</goal>
