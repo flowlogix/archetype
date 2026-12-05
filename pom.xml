@@ -15,7 +15,7 @@
     <version>x-SNAPSHOT</version>
 
     <name>Starter project Archetype</name>
-    <description>Create Complete, testable projects for Jakarta EE</description>
+    <description>No-boilerplate Java projects: the JStarter archetype creates complete, testable projects for Java, Jakarta EE and Quarkus</description>
     <url>https://github.com/flowlogix/archetype</url>
 
     <scm>

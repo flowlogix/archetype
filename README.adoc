@@ -1,10 +1,13 @@
-= FlowLogix Starter Archetype
+= JStarter Archetype: No-Boilerplate Java Projects
 
-This project is a Maven Archetype designed to create complete, testable projects for Jakarta EE. It provides a quick and easy way to set up a new project with a pre-configured structure and dependencies, following best practices.
+This project is the Maven Archetype behind JStarter. It creates complete, testable, no-boilerplate projects for Java, Jakarta EE and Quarkus. +
+Part of Flow Logix: No-Boilerplate Java. Documentation: https://docs.flowlogix.com/starter[docs.flowlogix.com/starter]
+
+It provides a quick and easy way to set up a new project with a pre-configured structure and dependencies, following best practices.
 
 == What is an Archetype?
 
-A Maven Archetype is a project templating toolkit. It allows users to create new Maven projects from a predefined template. This "FlowLogix Starter Archetype" serves as that template.
+A Maven Archetype is a project templating toolkit. It allows users to create new Maven projects from a predefined template. The JStarter Archetype serves as that template.
 
 == How to use this Archetype
 
@@ -39,6 +42,6 @@ Contributions are welcome! Please see the existing code for style and convention
 
 == Links
 
-*   FlowLogix Quick Start: https://start.flowlogix.com
-*   FlowLogix GitHub: https://github.com/flowlogix
-*   FlowLogix Dependency Chains: https://github.com/flowlogix/depchain
+*   JStarter: https://start.flowlogix.com
+*   Flow Logix GitHub: https://github.com/flowlogix
+*   Flow Logix Dependency Chains: https://github.com/flowlogix/depchain
