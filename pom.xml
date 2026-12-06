@@ -16,7 +16,7 @@
 
     <name>Starter project Archetype</name>
     <description>No-boilerplate Java projects: the JStarter archetype creates complete, testable projects for Java, Jakarta EE and Quarkus</description>
-    <url>https://github.com/flowlogix/archetype</url>
+    <url>https://docs.flowlogix.com/starter</url>
 
     <scm>
         <url>https://github.com/flowlogix/archetype/tree/main</url>
