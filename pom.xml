@@ -30,7 +30,7 @@
         <base.pom.version>156</base.pom.version>
         <flowlogix.bom.version>155</flowlogix.bom.version>
         <depchain.version>135</depchain.version>
-        <flowlogix.version>11.8</flowlogix.version>
+        <flowlogix.version>11.9</flowlogix.version>
         <shiro.version>3.0.2</shiro.version>
         <jakarta.agentic-ai.version>1.0.0-M1</jakarta.agentic-ai.version>
         <arquillian.graphene.version>3.0.1.Final</arquillian.graphene.version>
