@@ -20,7 +20,7 @@ javaDirectories << new File(request.getOutputDirectory(), request.getArtifactId(
 var testPackageFile = new File(request.getOutputDirectory(),
         request.getArtifactId() + "/src/test/java/" + request.package.replace('.', '/'))
 var integrationPackageFile = new File(testPackageFile, "its")
-if (request.properties['baseType'] in ["payara", "glassfish"]) {
+if (request.properties['baseType'] in ["payara", "glassfish", "wildfly", "openliberty"]) {
     integrationPackageFile.mkdirs()
 } else {
     // needs an application server

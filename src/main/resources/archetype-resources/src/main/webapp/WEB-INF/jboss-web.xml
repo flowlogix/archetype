@@ -1,0 +1,11 @@
+<jboss-web>
+    <resource-ref>
+        <res-ref-name>faces/ProjectStage</res-ref-name>
+        <jndi-name>java:comp/env/faces/Stage</jndi-name>
+    </resource-ref>
+    <env-entry>
+        <env-entry-name>faces/Stage</env-entry-name>
+        <env-entry-type>java.lang.String</env-entry-type>
+        <env-entry-value>#[[${faces.project.stage:Development}]]#</env-entry-value>
+    </env-entry>
+</jboss-web>
