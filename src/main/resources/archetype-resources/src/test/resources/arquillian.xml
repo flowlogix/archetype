@@ -24,7 +24,6 @@
             &dockerConfig;
         </configuration>
     </container>
-    <container qualifier="wildfly"/>
 
     <extension qualifier="webdriver">
         <property name="browser">${webdriver.browser}</property>
