@@ -6,7 +6,7 @@
     <parent>
         <groupId>com.flowlogix</groupId>
         <artifactId>infra-pom</artifactId>
-        <version>157</version>
+        <version>160</version>
     </parent>
 
     <groupId>com.flowlogix.archetypes</groupId>
@@ -27,10 +27,10 @@
     <properties>
         <checkstyle.suppressionsLocation>${maven.multiModuleProjectDirectory}/src/checkstyle/suppressions.xml</checkstyle.suppressionsLocation>
         <archetype.plugin.version>3.4.1</archetype.plugin.version>
-        <base.pom.version>157</base.pom.version>
-        <flowlogix.bom.version>156</flowlogix.bom.version>
-        <depchain.version>136</depchain.version>
-        <flowlogix.version>11.9</flowlogix.version>
+        <base.pom.version>160</base.pom.version>
+        <flowlogix.bom.version>157</flowlogix.bom.version>
+        <depchain.version>137</depchain.version>
+        <flowlogix.version>11.9.1</flowlogix.version>
         <shiro.version>3.0.2</shiro.version>
         <jakarta.agentic-ai.version>1.0.0-M1</jakarta.agentic-ai.version>
         <arquillian.graphene.version>3.0.1.Final</arquillian.graphene.version>
